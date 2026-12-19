@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
   <h1>🏥 Smart Queue Management System (SQMS)</h1>
   <p><strong>A production-ready, full-stack web application that digitizes queue management with real-time tracking, online booking, QR tokens, and live dashboards.</strong></p>
@@ -143,3 +144,6 @@ smart-queue-management-system/
 
 ---
 *Solving real-world queue problems in Sri Lanka 🇱🇰*
+=======
+# smart_queue_management_system
+>>>>>>> 7d8688ede4e5b60c3f13b63766f444165b588502
